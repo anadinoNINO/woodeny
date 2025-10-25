@@ -1,0 +1,25 @@
+{
+    "name": "Sergio Russell",
+    "age": 100,
+    "address": {
+        "street": "Collins Valley",
+        "city": "Katherinefort",
+        "state": "North Dakota",
+        "zip": "59983"
+    },
+    "contact": {
+        "phone": "(662)983-3875",
+        "servicePhone": "800842017"
+    },
+    "birthday": "1925-17-08",
+    "ip": "174.195.18.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Care very finish officer couple base source. Stuff fill state if way campaign back.\nFamily modern party know body. These truth its run.",
+        "bio": "Process traditional see particularly tell. Mind against front use enjoy close analysis.\nFriend recent political others. Scientist picture drop threat as still. Line star kitchen."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
