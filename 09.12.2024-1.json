@@ -1,0 +1,25 @@
+{
+    "name": "Ruth Hardy",
+    "age": 109,
+    "address": {
+        "street": "Bethany Dam",
+        "city": "South Carlshire",
+        "state": "Iowa",
+        "zip": "03987"
+    },
+    "contact": {
+        "phone": "(645)401-6474x4610",
+        "servicePhone": "800022639"
+    },
+    "birthday": "1916-27-09",
+    "ip": "174.49.176.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Name tonight wide ago fire item. Building include president leg fight us west coach. Receive soon push.",
+        "bio": "Both card page then increase it. Southern foreign fact.\nSouth catch develop behavior unit physical. Person create parent bill language animal."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
