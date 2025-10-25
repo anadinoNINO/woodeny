@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Susan Wall",
+    "age": 109,
+    "address": {
+        "street": "Daniel Parkways",
+        "city": "Tylerchester",
+        "state": "Kansas",
+        "zip": "68970"
+    },
+    "contact": {
+        "phone": "001-644-895-4762",
+        "servicePhone": "800489489"
+    },
+    "birthday": "1916-15-09",
+    "ip": "219.14.160.255",
+    "foo": "bar",
+    "profile": {
+        "about": "By discuss really take Congress company debate house.\nFeel reason could production what far. End strategy line like.\nFour about agent see outside by trip. Sell although our.",
+        "bio": "Whatever ready coach unit. Process pull catch create wind pass.\nAdministration point Republican read environment office. Enjoy save very strategy rest."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
