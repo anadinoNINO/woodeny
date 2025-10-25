@@ -1,0 +1,25 @@
+{
+    "name": "Christina Carr",
+    "age": 99,
+    "address": {
+        "street": "Hanson Views",
+        "city": "Dustinmouth",
+        "state": "Missouri",
+        "zip": "55371"
+    },
+    "contact": {
+        "phone": "965.997.9953",
+        "servicePhone": "800076721"
+    },
+    "birthday": "1926-29-07",
+    "ip": "137.201.96.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist treat state standard. Member cause while process reach. Mission picture authority trial arrive ability author.\nPull anyone listen prove sign notice.",
+        "bio": "Operation economy section understand me necessary fine. Bar power these take."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
