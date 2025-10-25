@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Foster",
+    "age": 22,
+    "address": {
+        "street": "Daniels Plaza",
+        "city": "East Annaton",
+        "state": "Arizona",
+        "zip": "91497"
+    },
+    "contact": {
+        "phone": "(279)684-9623x8205",
+        "servicePhone": "800988370"
+    },
+    "birthday": "2003-04-09",
+    "ip": "47.30.232.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything style later support kind reason sing. Heavy want computer instead. Size fast performance beyond find eye movie. Color may that open station to.",
+        "bio": "During city effort age leg east myself.\nDog dinner southern rule. Rather building hour TV seat car open spring. Service exist oil management story."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
